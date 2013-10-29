@@ -9,3 +9,21 @@ My parameters and set up for the large CONUS basins were at 0.5 degree. The para
 2. Sac parameters: I have a script that let's you generate most of the Sac parameters directly from the Noah soil file using pedo-transfer functions, although there are some parameters that you'll need to estimate. I also did some calibration (at 0.5 degree), and I can try to dig up those parameters for you.
 
 Before I left UW I was trying to clean up and organize the code a bit, but did not fully finish. I recall that there were still a few minor bugs that needed checking/fixing, and some streamlining to the code as well as documentation; I can try and figure out more details in the next few weeks, as time becomes more available.
+
+## Building the model on hydra:
+Set the following environmental variables:
+```
+export LIB_NETCDF=/usr/local/lib
+export INC_NETCDF=/usr/local/include
+```
+**For csh:**
+```
+source /usr/local/bin/client64
+```
+**For bash:**
+```
+export PGI=/opt/pgi
+export LM_LICENSE_FILE=$PGI/license.dat
+export PATH=$PGI/linux86-64/11.4/bin:$PATH
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/opt/pgi/linux86-64/11.4/libso:/opt/pgi/linux86/11.4/lib-linux86-g232:/opt/pgi/linux86/11.4/lib-linux86-g232-lf:/usr/include
+```
