@@ -17,20 +17,21 @@ git clone git@github.com:jhamman/ULM.git
 ```
 
 Set the following environmental variables:
-```
-export LIB_NETCDF=/usr/local/lib
-export INC_NETCDF=/usr/local/include
-```
+
 **For csh:**
 ```
+setenv LIB_NETCDF /usr/local/lib
+setenv INC_NETCDF /usr/local/include
 source /usr/local/bin/client64
 ```
 **For bash:**
 ```
+export LIB_NETCDF=/usr/local/lib
+export INC_NETCDF=/usr/local/include
 export PGI=/opt/pgi
 export LM_LICENSE_FILE=$PGI/license.dat
 export PATH=$PGI/linux86-64/11.4/bin:$PATH
-export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/opt/pgi/linux86-64/11.4/libso:/opt/pgi/linux86/11.4/lib-linux86-g232:/opt/pgi/linux86/11.4/lib-linux86-g232-lf:/usr/include
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/opt/pgi/linux86-64/11.4/libso:/opt/pgi/linux86/11.4/lib-linux86-g232:/opt/pgi/linux86/11.4/lib-linux86-g232-lf
 ```
 ###Build the model
 From the ULM top directory.  Simply run `make`
