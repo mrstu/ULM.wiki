@@ -1,0 +1,1 @@
+![WY 1992-2001 ULM and VIC SWE time series](ftp://ftp.hydro.washington.edu/pub/stumbaugh/Integrated_Scenarios/intcomp-20150324/test6a-BPA-IS.BigPanel.png)
